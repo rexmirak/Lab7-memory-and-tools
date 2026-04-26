@@ -1,0 +1,5 @@
+httpx==0.28.1
+pydantic==2.10.6
+numpy==2.2.4
+faiss-cpu==1.13.2
+mem0ai==0.1.90
